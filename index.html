@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Career Assistant Chatbot</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/2.16.105/pdf.min.js"></script>
+
+  </head>
+  <body>
+    <div class="app-container">
+      <header class="app-header">
+        <h1>AI Career Assistant</h1>
+        <p>Your personal guide to a successful career 🚀</p>
+      </header>
+
+      <div class="chat-container">
+        <div id="chat-box" class="chat-box">
+          <div class="bot-message fade-in">
+            👋 Hi! I'm your AI Career Assistant.<br />
+            Which career are you interested in?
+          </div>
+        </div>
+
+        <div class="input-container">
+          <input
+            type="text"
+            id="user-input"
+            placeholder="Type your answer..."
+            autocomplete="off"
+          />
+          <button id="send-btn">
+            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
